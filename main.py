@@ -7,9 +7,9 @@ Writes the one-line excuse to entry.txt in the output directory
 import os
 
 LINE = (
-    "It works on my machine because that is where the uncommitted fix, "
-    "the secret .env, and the only copy of the database live. "
-    "What I shipped you was a souvenir."
+    "It works on my machine because my machine has the uncommitted fix, "
+    "the secret .env, the only database, and absolutely no standards. "
+    "Yours, unfortunately, has standards."
 )
 
 
